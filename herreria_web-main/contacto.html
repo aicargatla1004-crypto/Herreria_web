@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Herrería Lopez</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="logo">
+            <a href="index.html">
+            <img src="images/Logo.png" alt="Logo" style="height: 40px; width: auto; margin-right: 10px; vertical-align: middle; float: left;">
+            <h1 style="display: inline;">Herrería Lopez</h1>
+            </a>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="servicios.html"><i class="fas fa-hammer"></i> Servicios</a></li>
+                <li><a href="nosotros.html"><i class="fas fa-people-arrows"></i> Nosotros</a></li>
+                <li><a href="contacto.html" class="active"><i class="fas fa-envelope"></i> Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- principal -->
+    <section class="contacto">
+        <h2><i class="fas fa-envelope-open-text"></i> Solicita tu Cotización personalizada</h2>
+        <p>¿Tienes un proyecto en mente o necesitas más información? Llena el formulario y nos pondremos en contacto contigo lo antes posible.</p>
+        <div class="contacto-container">
+            <!-- Formulario -->
+            <div class="formulario">
+                <form action="backend/enviar_formulario.php" method="post" id="contact-form" enctype="multipart/form-data">
+                    <label for="nombre"><i class="fas fa-user"></i> Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+
+                    <label for="email"><i class="fas fa-envelope"></i> Correo</label>
+                    <input type="email" id="email" name="email" placeholder="email@ejemplo.com" required>
+
+                    <label for="telefono"><i class="fas fa-phone"></i> Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Teléfono (Opcional)">
+
+                    <label for="tipo-proyecto"><i class="fas fa-hammer"></i> Tipo de Proyecto</label>
+                    <select id="tipo-proyecto" name="tipo_proyecto" required>
+                        <option value="General" disabled selected> Elige una opción </option>
+                        <option value="Portones y Canceles Metálicos">Portones y Canceles Metálicos</option>
+                        <option value="Puertas y Ventanas">Puertas y Ventanas de Herrería</option>
+                        <option value="Protecciones">Protecciones para Ventanas y Locales</option>
+                        <option value="Barandales y Pasamanos">Barandales y Pasamanos</option>
+                        <option value="Escaleras Metálicas">Escaleras Metálicas</option>
+                        <option value="Estructuras y Techos">Estructuras Metálicas y Techos</option>
+                        <option value="Rejas y Cercas">Rejas y Cercas de Seguridad</option>
+                        <option value="Soldadura y Reparaciones">Soldadura y Reparaciones</option>
+                        <option value="Otro">Otro servicio</option>
+                    </select>
+
+                    <label for="mensaje"><i class="fas fa-comment-dots"></i> Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Describe tu idea aquí..." required></textarea>
+
+                    <label for="archivo" class="label-archivo">
+                        <i class="fas fa-camera"></i>
+                        <span>Seleccionar Archivo... (Opcional)</span>
+                    </label>
+                    <input type="file" id="archivo" name="archivo" class="input-archivo" accept="image/png, image/jpeg">
+                    <span id="nombre-archivo">Ningún archivo seleccionado</span>
+                    <button type="submit" class="btn"><i class="fas fa-paper-plane" id="enviar-btn"></i> Enviar</button>
+                </form>
+            </div>
+
+            <!-- contacto -->
+            <div class="info-contacto">
+                <h3><i class="fas fa-map-marker-alt"></i> Nuestra ubicación</h3>
+                <p><strong>Dirección:</strong> Calle González Ortega #22C, Jocotepec, Jalisco, México</p>
+                <p><strong>Teléfono:</strong> +52 33 1116 6039</p>
+                <p><strong>Email:</strong> lopezherreria8@gmail.com</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3742.3564708053955!2d-103.42407299999999!3d20.285507000000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjDCsDE3JzA3LjgiTiAxMDPCsDI1JzI2LjciVw!5e0!3m2!1ses!2smx!4v1758254488295!5m2!1ses!2smx" 
+                width="90%" 
+                height="450" 
+                style="border:0; border-radius: 20px;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+             <div class="footer-social">
+                <h3>Síguenos en redes sociales</h3>
+                <div class="social-icons" style="display: flex; gap: 30px; justify-content: center;">
+                    <a href="https://www.facebook.com/share/1Hjc9Uross/?mibextid=wwXIfr" target="_blank" class="social-icon"><i class="fab fa-facebook-f" style="font-size: 24px;"></i></a>
+                    <a href="https://www.instagram.com/herreria_lopez8/" target="_blank" class="social-icon"><i class="fab fa-instagram" style="font-size: 24px;"></i></a>
+                    <a href="https://wa.me/+523311166039" target="_blank" class="social-icon"><i class="fab fa-whatsapp" style="font-size: 24px;"></i></a>
+
+                </div>
+            </div>
+            <div class="footer-info">
+                <p>&copy; 2025 Herreria Lopez - Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.menu').classList.toggle('active');
+        });
+    </script>
+    <script>
+    window.onload = function() {
+        const params = new URLSearchParams(window.location.search);
+        const status = params.get('status');
+        const errorMessage = params.get('msg');
+        
+        // --- Manejo de mensajes de éxito/error (ya lo tenías) ---
+        if (status === 'success') {
+            alert('¡Tu mensaje ha sido enviado con éxito! Nos pondremos en contacto contigo pronto.');
+            history.replaceState(null, '', window.location.pathname);
+        } else if (status === 'error_db_connect') {
+            alert('Lo sentimos, no pudimos conectar con la base de datos en este momento. Intenta de nuevo más tarde.');
+            history.replaceState(null, '', window.location.pathname);
+        } else if (status === 'error_query') {
+            alert('Hubo un error al guardar tu mensaje. Por favor, revisa tus datos e inténtalo de nuevo. Error: ' + (errorMessage ? decodeURIComponent(errorMessage) : 'Desconocido'));
+            history.replaceState(null, '', window.location.pathname);
+        }
+
+        // --- NUEVO: Pre-seleccionar el servicio en el <select> ---
+        const servicioFromURL = params.get('servicio');
+        const tipoProyectoSelect = document.getElementById('tipo-proyecto');
+
+        if (servicioFromURL && tipoProyectoSelect) {
+            // Decodificar el nombre del servicio de la URL
+            const decodedServicio = decodeURIComponent(servicioFromURL);
+            
+            // Iterar sobre las opciones para encontrar una coincidencia
+            for (let i = 0; i < tipoProyectoSelect.options.length; i++) {
+                if (tipoProyectoSelect.options[i].value === decodedServicio) {
+                    tipoProyectoSelect.selectedIndex = i; // Seleccionar la opción
+                    break; // Salir del bucle una vez encontrada la opción
+                }
+            }
+        }
+    };
+</script>
+    <script src="//code.tidio.co/ix9ol2lbepjupekbdotofnfqww0vtaql.js" async></script>
+</body>
+</html>
